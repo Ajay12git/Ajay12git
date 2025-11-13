@@ -1,16 +1,15 @@
-## Hi there 👋
+# 👋 Hi, I'm Ajay
 
-<!--
-**Ajay12git/Ajay12git** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🌐 Exploring how **AI and APIs** come together to build intelligent, connected products.  
+🧠 Curious about **how LLMs are applied** in real-world use cases — from chatbots to creative tools.  
+⚙️ Learning hands-on through small web projects and experiments.
 
-Here are some ideas to get you started:
+📚 Interests:  
+- Product thinking for AI systems  
+- API design and integration  
+- User experience in AI applications  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💬 Always open to collaborating or discussing how AI products are built and scaled.
+
+---
+_“Curiosity is the best debugging tool.”_
